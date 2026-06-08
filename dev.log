@@ -1,0 +1,10 @@
+▲ Next.js 16.2.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.9.19:3000
+- Environments: .env.local
+✓ Ready in 743ms
+
+○ Compiling / ...
+ GET / 200 in 5.0s (next.js: 4.9s, application-code: 167ms)
+
+C:\Users\cambio\Desktop\楽譜\score-app>
